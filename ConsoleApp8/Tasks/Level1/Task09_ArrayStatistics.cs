@@ -8,9 +8,7 @@ using CSharpPracticum.Common;
 
 namespace CSharpPracticum.Tasks.Level1;
 
-/// <summary>
-/// Задание 9. Статистика массива.
-/// </summary>
+
 [TaskInfo(
     "Массивы: min/max/sum/avg",
     "Найти минимум, максимум, сумму и среднее значение массива.",
@@ -20,20 +18,13 @@ namespace CSharpPracticum.Tasks.Level1;
     "Обработать пустой массив")]
 public class Task09_ArrayStatistics : ITask
 {
-    /// <summary>
-    /// Название задания.
-    /// </summary>
+   
     public string Title => "Массивы: min/max/sum/avg";
 
-    /// <summary>
-    /// Описание задания.
-    /// </summary>
     public string Description =>
         "Найти минимум, максимум, сумму и среднее значение массива.";
 
-    /// <summary>
-    /// Требования к выполнению задания.
-    /// </summary>
+   
     public string[] Requirements =>
     [
         "Создать массив из 20 случайных чисел от 1 до 100",
@@ -42,9 +33,7 @@ public class Task09_ArrayStatistics : ITask
         "Обработать пустой массив"
     ];
 
-    /// <summary>
-    /// Находит минимальный элемент массива.
-    /// </summary>
+   
     private static int FindMin(int[] numbers)
     {
         if (numbers.Length == 0)
@@ -61,9 +50,7 @@ public class Task09_ArrayStatistics : ITask
         return min;
     }
 
-    /// <summary>
-    /// Находит максимальный элемент массива.
-    /// </summary>
+   
     private static int FindMax(int[] numbers)
     {
         if (numbers.Length == 0)
@@ -80,9 +67,7 @@ public class Task09_ArrayStatistics : ITask
         return max;
     }
 
-    /// <summary>
-    /// Находит сумму элементов массива.
-    /// </summary>
+    
     private static int FindSum(int[] numbers)
     {
         int sum = 0;
@@ -95,9 +80,7 @@ public class Task09_ArrayStatistics : ITask
         return sum;
     }
 
-    /// <summary>
-    /// Находит среднее значение элементов массива.
-    /// </summary>
+  
     private static double FindAverage(int[] numbers)
     {
         if (numbers.Length == 0)
@@ -106,9 +89,7 @@ public class Task09_ArrayStatistics : ITask
         return (double)FindSum(numbers) / numbers.Length;
     }
 
-    /// <summary>
-    /// Запускает выполнение задания.
-    /// </summary>
+    
     public void Run()
     {
         Random random = new Random();

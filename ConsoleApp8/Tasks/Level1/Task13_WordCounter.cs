@@ -8,9 +8,7 @@ using CSharpPracticum.Common;
 
 namespace CSharpPracticum.Tasks.Level1;
 
-/// <summary>
-/// Задание 13. Подсчёт повторений слов в тексте.
-/// </summary>
+
 [TaskInfo(
     "Счётчик вхождений слов в тексте",
     "Посчитать, сколько раз каждое слово встречается в тексте.",
@@ -20,20 +18,14 @@ namespace CSharpPracticum.Tasks.Level1;
     "Сортировать результат по убыванию количества")]
 public class Task13_WordCounter : ITask
 {
-    /// <summary>
-    /// Название задания.
-    /// </summary>
+   
     public string Title => "Счётчик вхождений слов в тексте";
 
-    /// <summary>
-    /// Описание задания.
-    /// </summary>
+   
     public string Description =>
         "Посчитать, сколько раз каждое слово встречается в тексте.";
 
-    /// <summary>
-    /// Требования к выполнению задания.
-    /// </summary>
+
     public string[] Requirements =>
     [
         "Использовать Dictionary<string, int>",
@@ -42,9 +34,7 @@ public class Task13_WordCounter : ITask
         "Сортировать результат по убыванию количества"
     ];
 
-    /// <summary>
-    /// Запускает выполнение задания.
-    /// </summary>
+   
     public void Run()
     {
         Console.WriteLine("Введите текст:");

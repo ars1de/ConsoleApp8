@@ -9,9 +9,7 @@ using System.Diagnostics;
 
 namespace CSharpPracticum.Tasks.Level1;
 
-/// <summary>
-/// Задание 10. Сортировка пузырьком и вставками.
-/// </summary>
+
 [TaskInfo(
     "Сортировка пузырьком + вставками",
     "Отсортировать массив двумя алгоритмами и сравнить время выполнения.",
@@ -22,20 +20,14 @@ namespace CSharpPracticum.Tasks.Level1;
     "Сравнить результаты сортировки")]
 public class Task10_SortingAlgorithms : ITask
 {
-    /// <summary>
-    /// Название задания.
-    /// </summary>
+  
     public string Title => "Сортировка пузырьком + вставками";
 
-    /// <summary>
-    /// Описание задания.
-    /// </summary>
+   
     public string Description =>
         "Отсортировать массив двумя алгоритмами и сравнить время выполнения.";
 
-    /// <summary>
-    /// Требования к выполнению задания.
-    /// </summary>
+  
     public string[] Requirements =>
     [
         "Реализовать BubbleSort и InsertionSort отдельными методами",
@@ -45,9 +37,7 @@ public class Task10_SortingAlgorithms : ITask
         "Сравнить результаты сортировки"
     ];
 
-    /// <summary>
-    /// Сортирует массив методом пузырька.
-    /// </summary>
+   
     private static void BubbleSort(int[] numbers)
     {
         for (int i = 0; i < numbers.Length - 1; i++)
@@ -64,9 +54,7 @@ public class Task10_SortingAlgorithms : ITask
         }
     }
 
-    /// <summary>
-    /// Сортирует массив методом вставок.
-    /// </summary>
+ 
     private static void InsertionSort(int[] numbers)
     {
         for (int i = 1; i < numbers.Length; i++)
@@ -84,9 +72,7 @@ public class Task10_SortingAlgorithms : ITask
         }
     }
 
-    /// <summary>
-    /// Проверяет, совпадают ли два массива.
-    /// </summary>
+ 
     private static bool AreEqual(int[] first, int[] second)
     {
         if (first.Length != second.Length)
@@ -101,9 +87,7 @@ public class Task10_SortingAlgorithms : ITask
         return true;
     }
 
-    /// <summary>
-    /// Запускает выполнение задания.
-    /// </summary>
+  
     public void Run()
     {
         Random random = new Random();

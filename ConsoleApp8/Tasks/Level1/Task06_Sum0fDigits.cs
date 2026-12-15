@@ -8,9 +8,7 @@ using CSharpPracticum.Common;
 
 namespace CSharpPracticum.Tasks.Level1;
 
-/// <summary>
-/// Задание 6. Сумма цифр числа двумя способами.
-/// </summary>
+
 [TaskInfo(
     "Сумма цифр числа",
     "Найти сумму цифр введённого числа двумя способами: через строку и арифметически.",
@@ -19,20 +17,13 @@ namespace CSharpPracticum.Tasks.Level1;
     "Для отрицательных чисел использовать модуль")]
 public class Task06_SumOfDigits : ITask
 {
-    /// <summary>
-    /// Название задания.
-    /// </summary>
+   
     public string Title => "Сумма цифр числа";
 
-    /// <summary>
-    /// Описание задания.
-    /// </summary>
+   
     public string Description =>
         "Найти сумму цифр введённого числа двумя способами.";
 
-    /// <summary>
-    /// Требования к заданию.
-    /// </summary>
     public string[] Requirements =>
     [
         "Решить задачу через строку",
@@ -41,9 +32,7 @@ public class Task06_SumOfDigits : ITask
         "Для отрицательных чисел использовать модуль"
     ];
 
-    /// <summary>
-    /// Запускает выполнение задания.
-    /// </summary>
+
     public void Run()
     {
         Console.Write("Введите целое число: ");
@@ -62,9 +51,7 @@ public class Task06_SumOfDigits : ITask
         Console.WriteLine($"Способ 2 (арифметический): {result2}");
     }
 
-    /// <summary>
-    /// Находит сумму цифр числа через строку.
-    /// </summary>
+ 
     private static long SumDigitsByString(long number)
     {
         string numberText = Math.Abs(number).ToString();
@@ -78,9 +65,7 @@ public class Task06_SumOfDigits : ITask
         return sum;
     }
 
-    /// <summary>
-    /// Находит сумму цифр числа арифметическим способом.
-    /// </summary>
+
     private static long SumDigitsByArithmetic(long number)
     {
         long n = Math.Abs(number);

@@ -9,9 +9,7 @@ using CSharpPracticum.Common;
 
 namespace CSharpPracticum.Tasks.Level1;
 
-/// <summary>
-/// Задание 3. Калькулятор с обработкой деления на ноль.
-/// </summary>
+
 [TaskInfo(
     "Калькулятор с делением на ноль",
     "Создать простой калькулятор с обработкой деления на ноль.",

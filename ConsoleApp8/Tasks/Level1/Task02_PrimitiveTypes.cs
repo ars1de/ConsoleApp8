@@ -3,9 +3,7 @@ using CSharpPracticum.Common;
 
 namespace CSharpPracticum.Tasks.Level1;
 
-/// <summary>
-/// Задание 2. Переменные примитивных типов.
-/// </summary>
+
 [TaskInfo(
     "Переменные примитивных типов",
     "Объявить переменные примитивных типов и вывести их значения и типы.",
@@ -14,20 +12,14 @@ namespace CSharpPracticum.Tasks.Level1;
     "Для decimal использовать суффикс m, для float — f")]
 public class Task02_PrimitiveTypes : ITask
 {
-    /// <summary>
-    /// Название задания.
-    /// </summary>
+    
     public string Title => "Переменные примитивных типов";
 
-    /// <summary>
-    /// Описание задания.
-    /// </summary>
+  
     public string Description =>
         "Объявить переменные примитивных типов и вывести их значения и типы.";
 
-    /// <summary>
-    /// Требования к заданию.
-    /// </summary>
+
     public string[] Requirements =>
     [
         "Объявить int, long, double, float, decimal, bool, char и string",
@@ -35,9 +27,7 @@ public class Task02_PrimitiveTypes : ITask
         "Для decimal использовать суффикс m, для float — f"
     ];
 
-    /// <summary>
-    /// Запускает выполнение задания.
-    /// </summary>
+   
     public void Run()
     {
         int age = 20;

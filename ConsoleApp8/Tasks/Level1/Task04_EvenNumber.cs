@@ -8,9 +8,7 @@ using CSharpPracticum.Common;
 
 namespace CSharpPracticum.Tasks.Level1;
 
-/// <summary>
-/// Задание 4. Проверка чётности числа двумя способами.
-/// </summary>
+
 [TaskInfo(
     "Чётность числа (два способа)",
     "Определить, является ли введённое число чётным.",
@@ -19,20 +17,14 @@ namespace CSharpPracticum.Tasks.Level1;
     "Оформить оба способа отдельными методами")]
 public class Task04_EvenNumber : ITask
 {
-    /// <summary>
-    /// Название задания.
-    /// </summary>
+   
     public string Title => "Чётность числа (два способа)";
 
-    /// <summary>
-    /// Описание задания.
-    /// </summary>
+
     public string Description =>
         "Определить, является ли введённое число чётным.";
 
-    /// <summary>
-    /// Требования к заданию.
-    /// </summary>
+ 
     public string[] Requirements =>
     [
         "Использовать % 2 == 0",
@@ -40,9 +32,7 @@ public class Task04_EvenNumber : ITask
         "Создать два отдельных метода"
     ];
 
-    /// <summary>
-    /// Запускает выполнение задания.
-    /// </summary>
+
     public void Run()
     {
         Console.Write("Введите целое число: ");
@@ -68,17 +58,13 @@ public class Task04_EvenNumber : ITask
         Console.WriteLine(secondResult);
     }
 
-    /// <summary>
-    /// Проверяет чётность числа через остаток от деления.
-    /// </summary>
+
     private static bool IsEven(int number)
     {
         return number % 2 == 0;
     }
 
-    /// <summary>
-    /// Проверяет чётность числа через тернарный оператор.
-    /// </summary>
+
     private static string IsEvenTernary(int number)
     {
         return number % 2 == 0

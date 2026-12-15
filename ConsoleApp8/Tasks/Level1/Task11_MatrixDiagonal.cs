@@ -8,9 +8,7 @@ using CSharpPracticum.Common;
 
 namespace CSharpPracticum.Tasks.Level1;
 
-/// <summary>
-/// Задание 11. Сумма главной диагонали матрицы.
-/// </summary>
+
 [TaskInfo(
     "Диагональ матрицы N×N",
     "Найти сумму элементов главной диагонали квадратной матрицы.",
@@ -20,20 +18,13 @@ namespace CSharpPracticum.Tasks.Level1;
     "Вывести матрицу и сумму диагонали")]
 public class Task11_MatrixDiagonal : ITask
 {
-    /// <summary>
-    /// Название задания.
-    /// </summary>
+    
     public string Title => "Диагональ матрицы N×N";
 
-    /// <summary>
-    /// Описание задания.
-    /// </summary>
+  
     public string Description =>
         "Найти сумму элементов главной диагонали квадратной матрицы.";
 
-    /// <summary>
-    /// Требования к выполнению задания.
-    /// </summary>
     public string[] Requirements =>
     [
         "Размер матрицы N вводится пользователем (минимум 2)",
@@ -42,9 +33,7 @@ public class Task11_MatrixDiagonal : ITask
         "Вывести матрицу и сумму диагонали"
     ];
 
-    /// <summary>
-    /// Запускает выполнение задания.
-    /// </summary>
+   
     public void Run()
     {
         int n;
@@ -62,7 +51,7 @@ public class Task11_MatrixDiagonal : ITask
         int[,] matrix = new int[n, n];
         Random random = new Random();
 
-        // Заполняем матрицу случайными числами от 1 до 9.
+        
         for (int i = 0; i < n; i++)
         {
             for (int j = 0; j < n; j++)
@@ -86,7 +75,7 @@ public class Task11_MatrixDiagonal : ITask
 
         int sum = 0;
 
-        // Считаем сумму главной диагонали одним циклом for.
+        
         for (int i = 0; i < n; i++)
         {
             sum += matrix[i, i];

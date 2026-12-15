@@ -2,9 +2,7 @@
 
 namespace CSharpPracticum.Tasks.Level1;
 
-/// <summary>
-/// Задание 7. Реверс строки без LINQ.
-/// </summary>
+
 [TaskInfo(
     "Реверс строки без LINQ",
     "Перевернуть введённую пользователем строку.",
@@ -13,20 +11,13 @@ namespace CSharpPracticum.Tasks.Level1;
     "Корректно обработать пустую строку")]
 public class Task07_ReverseString : ITask
 {
-    /// <summary>
-    /// Название задания.
-    /// </summary>
     public string Title => "Реверс строки без LINQ";
 
-    /// <summary>
-    /// Описание задания.
-    /// </summary>
+  
     public string Description =>
         "Перевернуть введённую пользователем строку.";
 
-    /// <summary>
-    /// Требования к заданию.
-    /// </summary>
+   
     public string[] Requirements =>
     [
         "Не использовать Array.Reverse и LINQ",
@@ -34,9 +25,7 @@ public class Task07_ReverseString : ITask
         "Корректно обработать пустую строку"
     ];
 
-    /// <summary>
-    /// Запускает выполнение задания.
-    /// </summary>
+    
     public void Run()
     {
         Console.Write("Введите строку: ");

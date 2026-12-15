@@ -9,9 +9,7 @@ using System.Globalization;
 
 namespace CSharpPracticum.Tasks.Level1;
 
-/// <summary>
-/// Задание 14. Вычисление возраста по дате рождения.
-/// </summary>
+
 [TaskInfo(
     "Возраст по дате рождения",
     "Вычислить точный возраст человека в годах, месяцах и днях.",
@@ -21,20 +19,14 @@ namespace CSharpPracticum.Tasks.Level1;
     "Некорректную дату обработать без падения программы")]
 public class Task14_AgeCalculator : ITask
 {
-    /// <summary>
-    /// Название задания.
-    /// </summary>
+    
     public string Title => "Возраст по дате рождения";
 
-    /// <summary>
-    /// Описание задания.
-    /// </summary>
+   
     public string Description =>
         "Вычислить точный возраст человека в годах, месяцах и днях.";
 
-    /// <summary>
-    /// Требования к выполнению задания.
-    /// </summary>
+   
     public string[] Requirements =>
     [
         "Использовать DateTime.TryParse",
@@ -43,9 +35,7 @@ public class Task14_AgeCalculator : ITask
         "Некорректную дату обработать без падения программы"
     ];
 
-    /// <summary>
-    /// Запускает выполнение задания.
-    /// </summary>
+  
     public void Run()
     {
         Console.Write("Введите дату рождения (дд.MM.гггг): ");
